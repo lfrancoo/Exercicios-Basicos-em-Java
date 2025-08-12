@@ -1,0 +1,19 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner scanner = new Scanner(System.in);
+		
+		System.out.print("Digite o valor do primeiro angulo do triangulo: "); 
+        int ang1 = scanner.nextInt();
+        
+        System.out.print("Digite o valor do segundo angulo do triangulo: "); 
+        int ang2 = scanner.nextInt();
+        
+        int ang3;
+        ang3 = 180 - (ang1 + ang2);
+        
+        System.out.print("O valor do terceiro angulo é: " + ang3); 
+        
+	}
+}

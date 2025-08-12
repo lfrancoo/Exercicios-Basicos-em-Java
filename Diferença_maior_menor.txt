@@ -1,0 +1,23 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner scanner = new Scanner(System.in); // cria o leitor de entrada
+		
+	    System.out.print("Digite o primeiro valor: "); // escreve
+        int n1 = scanner.nextInt(); // lê um número inteiro e armazena na variável "numero" 
+        
+        System.out.print("Digite o segundo valor: "); // escreve
+        int n2 = scanner.nextInt(); // lê um número inteiro e armazena na variável "numero"
+        
+        int diferença;
+        
+        if (n1>n2){
+            diferença = n1 - n2;
+        }else{
+            diferença = n2 - n1;
+        }
+        
+        System.out.println("A diferença do maior pelo menor é:" + diferença );
+	}
+}

@@ -1,0 +1,34 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	   Scanner scanner = new Scanner(System.in);
+	   
+	   
+       //Matrizes são usadas para armazenar vários valores em uma única variável, em vez de declarar variáveis separadas para cada valor.
+       //Para declarar um array, defina o tipo de variável com colchetes :
+	   String[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+	   //Você pode acessar um elemento de uma matriz consultando o número do índice.
+	   System.out.println("O primeirio elemento da array é: " + cars[0] + "\n");
+	   
+	   //Para descobrir quantos elementos uma matriz possui, use a length propriedade:
+	   System.out.println("A quantidade de elemntos da array é: " + cars.length + "\n");
+	   
+	   //Você pode percorrer os elementos da matriz com o for loop e usar a length:
+	   System.out.println("método for + lenght:");
+	   for (int i = 0; i < cars.length; i++) {
+            System.out.println(cars[i]);
+        }
+        
+        System.out.println("");
+        
+        //Há também um loop " for-each ", que é usado exclusivamente para percorrer elementos em matrizes:
+        System.out.println("método for-each:");
+        for (String i : cars) {
+            System.out.println(i);
+        }
+        
+	           
+    }
+	   
+}

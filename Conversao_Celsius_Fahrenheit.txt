@@ -1,0 +1,16 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner scanner = new Scanner(System.in);
+		
+		System.out.print("Digite a temperatura em graus Celsius: "); 
+        double temperatura = scanner.nextDouble();
+        
+        double conversao;
+        
+        conversao = (temperatura * 9 + 160)/5;
+        
+        System.out.print("A respectiva temperatura na escala Fahrenheit é: " + conversao +"F");
+	}
+}

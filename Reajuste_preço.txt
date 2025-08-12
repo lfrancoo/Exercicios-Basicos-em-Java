@@ -1,0 +1,28 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner scanner = new Scanner (System.in);
+	    
+	    System.out.println("Qual é o preço atual do produto?: ");
+	    double preco_atual =  scanner.nextDouble();
+	    
+	    System.out.println("Quantos produtos foram vendidos no mês?: ");
+	    int vendas_mensais = scanner.nextInt();
+	    
+	    double preco_novo;
+	    
+	    if (preco_atual<30 && vendas_mensais<500){
+	       preco_novo = preco_atual * 1.10;
+	       System.out.println("O novo valor do produto será: " + preco_novo);
+	        
+	    } else if (preco_atual >= 30 && preco_atual < 80 && vendas_mensais >= 500 && vendas_mensais <1000){
+	        preco_novo = preco_atual * 1.15;
+            System.out.println("O novo valor do produto será: " + preco_novo);
+	        } else if (preco_atual >= 80 && vendas_mensais >= 1000){
+	            preco_novo = preco_atual * 1.25;
+	            System.out.println("O novo valor do produto será: " + preco_novo);
+	            }
+	    
+	}
+}

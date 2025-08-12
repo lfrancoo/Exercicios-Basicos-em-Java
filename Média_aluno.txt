@@ -1,0 +1,34 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner scanner = new Scanner(System.in); // cria o leitor de entrada
+		
+	    System.out.print("Digite a primeira nota: "); // escreve
+        double n1 = scanner.nextDouble(); // lê um número inteiro e armazena na variável "numero" 
+        
+        System.out.print("Digite a segundo nota: "); // escreve
+        double n2 = scanner.nextDouble(); // lê um número inteiro e armazena na variável "numero"
+        
+        System.out.print("Digite a terceira nota: "); // escreve
+        double n3 = scanner.nextDouble(); // lê um número inteiro e armazena na variável "numero"
+        
+        System.out.print("Digite a quarta nota: "); // escreve
+        double n4 = scanner.nextDouble(); // lê um número inteiro e armazena na variável "numero"
+        
+        double media;
+       
+        media = (n1+n2+n3+n4)/4.0;
+        
+         System.out.println("A média do aluno é:" + media);
+        
+        if (media>6.0){
+            System.out.println("APROVADO");
+        }else if (media==6.0){
+             System.out.println("EXAME");
+             }else{
+                  System.out.println("REPROVADO");
+             }
+        
+	}
+}

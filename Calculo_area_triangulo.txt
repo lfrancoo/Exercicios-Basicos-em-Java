@@ -1,0 +1,19 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner scanner = new Scanner(System.in); // cria o leitor de entrada
+		
+	    System.out.print("Digite o valor da altura do triângulo em cm: "); // escreve
+        int altura = scanner.nextInt(); // lê um número inteiro e armazena na variável "numero" 
+        
+        System.out.print("Digite o valor da base do triângulo em cm: "); // escreve
+        int base = scanner.nextInt(); // lê um número inteiro e armazena na variável "numero"
+        
+        int area;
+        
+        area = (altura * base)/2;
+        
+        System.out.println("Área do triângulo é: " + area +"cm²");
+	}
+}
